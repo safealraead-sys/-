@@ -1,0 +1,23 @@
+{
+  "name": "حسابي الشخصي - إدارة الراتب والديون",
+  "short_name": "حسابي",
+  "description": "تطبيق شخصي لإدارة الرصيد التراكمي، الراتب الأسبوعي، المصروفات، والديون بالدينار العراقي بدون إنترنت.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
